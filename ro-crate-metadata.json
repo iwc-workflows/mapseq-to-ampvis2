@@ -21,7 +21,7 @@
         {
             "@id": "./",
             "@type": "Dataset",
-            "datePublished": "2026-09-29T09:10:51.275635",
+            "datePublished": "2026-12-01T09:54:09.163368",
             "hasPart": [
                 {
                     "@id": "mapseq-to-ampvis2.ga"
@@ -67,7 +67,7 @@
                     "@id": "https://orcid.org/0009-0000-2501-8053"
                 },
                 {
-                    "@id": "#59350b89-6355-49ab-8e35-1e11a22684fd"
+                    "@id": "#beafe79d-fbf7-4761-882a-ba202607007e"
                 }
             ],
             "name": "mapseq-to-ampvis2/main",
@@ -75,7 +75,7 @@
                 "@id": "#galaxy"
             },
             "url": "https://github.com/iwc-workflows/mapseq-to-ampvis2",
-            "version": "0.5"
+            "version": "0.6"
         },
         {
             "@id": "#galaxy",
@@ -95,7 +95,7 @@
             "name": "Rand Zoabi"
         },
         {
-            "@id": "#59350b89-6355-49ab-8e35-1e11a22684fd",
+            "@id": "#beafe79d-fbf7-4761-882a-ba202607007e",
             "@type": "Person",
             "name": "Mara Besemer"
         },
@@ -146,7 +146,7 @@
             "conformsTo": {
                 "@id": "https://w3id.org/ro/terms/test#PlanemoEngine"
             },
-            "engineVersion": ">=0.75.47"
+            "engineVersion": ">=0.75.48"
         },
         {
             "@id": "https://w3id.org/ro/terms/test#PlanemoEngine",
